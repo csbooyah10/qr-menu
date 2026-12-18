@@ -5,17 +5,17 @@ Tourists scan a QR code at the table, pick dishes, and show a Chinese order list
 
 ## How it works
 
-- `site/index.html?r=<id>` shows the menu stored in `site/menus/<id>.json`.
+- `docs/index.html?r=<id>` shows the menu stored in `docs/menus/<id>.json`.
 - Each restaurant has its own file: theme colors, logo, cover photo, dishes, prices, translations.
 - No server, no database, no monthly API cost. Any static host works.
 
 ## Files
 
-- `site/index.html`, `app.js`, `style.css`: the menu customers see.
-- `site/editor.html`, `editor.js`: form editor with live phone preview.
-- `site/qr.html?r=<id>`: printable A4 sheet with 4 QR table cards.
-- `site/menus/*.json`: one file per restaurant.
-- `site/vendor/qrcode.js`: QR generator (MIT license, Kazuhiko Arase).
+- `docs/index.html`, `app.js`, `style.css`: the menu customers see.
+- `docs/editor.html`, `editor.js`: form editor with live phone preview.
+- `docs/qr.html?r=<id>`: printable A4 sheet with 4 QR table cards.
+- `docs/menus/*.json`: one file per restaurant.
+- `docs/vendor/qrcode.js`: QR generator (MIT license, Kazuhiko Arase).
 
 ## Customer features
 
@@ -33,19 +33,26 @@ Tourists scan a QR code at the table, pick dishes, and show a Chinese order list
 2. Set the menu id (e.g. `ah-bo-seafood`), name, hours, address, phone.
 3. Pick a theme preset or set colors; upload logo and cover photo.
 4. Add categories and dishes. Yellow boxes = missing translation.
-5. Click **Download JSON**, put the file in `site/menus/`, publish.
+5. Click **Download JSON**, put the file in `docs/menus/`, publish.
 6. Open `qr.html?r=<id>` and print the table cards.
 
 ## Change prices or dishes later
 
 1. Open `editor.html?r=<id>` (loads the published menu).
 2. Edit, check the phone preview, **Download JSON**.
-3. Replace `site/menus/<id>.json`, publish again. The QR code stays the same.
+3. Replace `docs/menus/<id>.json`, publish again. The QR code stays the same.
+
+## Publish (GitHub Pages)
+
+The site is served from the `docs/` folder on the `main` branch.
+
+- Easiest: on github.com open `docs/menus/`, click **Add file → Upload files**, drop the new `<id>.json`, commit. The live site updates in about 1 minute.
+- Or with git: copy the file into `docs/menus/`, then `git add`, `git commit`, `git push`.
 
 ## Local test
 
 ```bash
-cd site && python3 -m http.server 8000
+cd docs && python3 -m http.server 8000
 # open http://localhost:8000/index.html?r=hongmaogang
 ```
 
