@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR table card</title>
+  <style>
+    :root { --primary: #a3221b; --bg: #fbf6ee; --text: #2b1d16; --accent: #d99a2b; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e9eaec; font-family: system-ui, -apple-system, "PingFang TC", "Noto Sans TC", "Apple SD Gothic Neo", "Hiragino Sans", sans-serif; color: var(--text); }
+    .serif .name { font-family: "Noto Serif TC", "Songti TC", "Hiragino Mincho ProN", Georgia, serif; }
+    .bar { display: flex; gap: 10px; align-items: center; justify-content: center; padding: 12px; font-size: 14px; }
+    .bar button { border: 0; border-radius: 8px; padding: 8px 14px; background: #1f2328; color: #fff; font: inherit; cursor: pointer; }
+    .page { width: 210mm; height: 297mm; margin: 0 auto 20px; background: #fff; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; }
+    .card { border: 0.2mm dashed #c8c8c8; padding: 9mm 8mm; display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--bg); position: relative; overflow: hidden; }
+    .card::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 30mm; background: var(--primary); }
+    .card > * { position: relative; }
+    .logo { width: 16mm; height: 16mm; border-radius: 3mm; object-fit: cover; background: #fff; margin-top: -2mm; }
+    .name { font-size: 7.2mm; font-weight: 700; color: #fff; line-height: 1.15; margin-top: 1mm; }
+    .name small { display: block; font-size: 3.6mm; font-weight: 500; opacity: .9; margin-top: 1mm; }
+    .qr { margin-top: 9mm; width: 52mm; height: 52mm; padding: 3mm; background: #fff; border-radius: 3mm; border: 0.8mm solid var(--primary); }
+    .qr svg { width: 100%; height: 100%; display: block; }
+    .scan { margin-top: 5mm; font-size: 6mm; font-weight: 800; color: var(--primary); }
+    .scan-l { margin-top: 1.5mm; font-size: 3.6mm; line-height: 1.5; }
+    .langs { margin-top: auto; font-size: 3.2mm; color: #fff; background: var(--primary); border-radius: 99mm; padding: 1.2mm 4mm; }
+    .err { padding: 40px; text-align: center; }
+    @media print {
+      body { background: #fff; }
+      .bar { display: none; }
+      .page { margin: 0; }
+      @page { size: A4; margin: 0; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <div class="bar"><span>4 table cards per A4 page. Cut along the dashed lines.</span><button onclick="print()">Print</button></div>
+  <div id="out"></div>
+  <script src="vendor/qrcode.js"></script>
+  <script>
+  (async () => {
+    const SCAN = { zh: "掃描看菜單", en: "Scan for menu", ko: "QR 스캔하여 메뉴 보기", ja: "スキャンしてメニューを見る" };
+    const LANG_LABEL = { zh: "中文", en: "English", ko: "한국어", ja: "日本語" };
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const params = new URLSearchParams(location.search);
+    const id = (params.get("r") || "hongmaogang").replace(/[^a-z0-9_-]/gi, "");
+    const out = document.getElementById("out");
+
+    let menu = null;
+    try {
+      const r = await fetch("menus/" + id + ".json", { cache: "no-cache" });
+      if (r.ok) menu = await r.json();
+    } catch {}
+    if (!menu) { // fall back to the editor's unsaved draft
+      try { const d = JSON.parse(localStorage.getItem("qrmenu:editor:draft") || "null"); if (d && d.id === id) menu = d; } catch {}
+    }
+    if (!menu) { out.innerHTML = `<p class="err">Menu “${esc(id)}” not found.</p>`; return; }
+
+    const url = params.get("url") || new URL("index.html?r=" + id, location.href).href;
+    const t = menu.theme || {};
+    const root = document.documentElement.style;
+    if (t.primary) root.setProperty("--primary", t.primary);
+    if (t.background) root.setProperty("--bg", t.background);
+    if (t.text) root.setProperty("--text", t.text);
+    if (t.font === "serif") document.body.classList.add("serif");
+
+    const langs = menu.languages || ["zh", "en"];
+    const base = langs[0];
+    const name = (l) => (menu.name && (menu.name[l] || menu.name.en)) || "";
+    const second = langs.includes("en") && base !== "en" ? "en" : langs[1];
+    const qr = qrcode(0, "M");
+    qr.addData(url);
+    qr.make();
+    const svg = qr.createSvgTag({ cellSize: 4, margin: 0, scalable: true });
+    const logo = /^(https?:\/\/|data:image\/|[\w\-./]+$)/i.test(t.logo || "") ? t.logo : "";
+
+    const card = `<div class="card">
+      ${logo ? `<img class="logo" src="${esc(logo)}" alt="">` : ""}
+      <div class="name">${esc(name(base))}${second && name(second) !== name(base) ? `<small>${esc(name(second))}</small>` : ""}</div>
+      <div class="qr">${svg}</div>
+      <div class="scan">${esc(SCAN[base] || SCAN.en)}</div>
+      <div class="scan-l">${langs.filter((l) => l !== base).map((l) => esc(SCAN[l] || "")).join("<br>")}</div>
+      <div class="langs">${langs.map((l) => esc(LANG_LABEL[l] || l)).join(" · ")}</div>
+    </div>`;
+    out.innerHTML = `<div class="page">${card.repeat(4)}</div>`;
+    document.title = name(base) + " · QR card";
+  })();
+  </script>
+</body>
+</html>

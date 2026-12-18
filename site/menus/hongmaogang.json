@@ -1,0 +1,537 @@
+{
+  "id": "hongmaogang",
+  "demo": true,
+  "languages": [
+    "zh",
+    "en",
+    "ko",
+    "ja"
+  ],
+  "currency": "NT$",
+  "name": {
+    "zh": "紅毛港海鮮餐廳",
+    "en": "Hong Mao Gang Seafood",
+    "ko": "홍마오강 해산물 레스토랑",
+    "ja": "紅毛港海鮮レストラン"
+  },
+  "tagline": {
+    "zh": "1989 年創立．南台灣季節海鮮",
+    "en": "Southern Taiwan seasonal seafood since 1989",
+    "ko": "1989년 창업 · 남부 대만 제철 해산물",
+    "ja": "1989年創業・南台湾の旬の海鮮"
+  },
+  "address": {
+    "zh": "高雄市苓雅區三多三路214號",
+    "en": "No. 214, Sanduo 3rd Rd, Lingya Dist., Kaohsiung",
+    "ko": "가오슝시 링야구 싼둬3로 214호",
+    "ja": "高雄市苓雅区三多三路214号"
+  },
+  "hours": {
+    "zh": "午餐 11:30–14:00．晚餐 17:00–21:00",
+    "en": "Lunch 11:30–14:00 · Dinner 17:00–21:00",
+    "ko": "점심 11:30–14:00 · 저녁 17:00–21:00",
+    "ja": "ランチ 11:30–14:00・ディナー 17:00–21:00"
+  },
+  "phone": "07-335-3606",
+  "mapUrl": "https://www.google.com/maps/search/?api=1&query=%E7%B4%85%E6%AF%9B%E6%B8%AF%E6%B5%B7%E9%AE%AE%E9%A4%90%E5%BB%B3%20%E4%B8%89%E5%A4%9A%E4%B8%89%E8%B7%AF214%E8%99%9F&query_place_id=ChIJFxV2uoIEbjQRW1fJDetoceE",
+  "notice": {
+    "zh": "標示「時價」的海鮮依當日漁獲計價，請洽服務人員。",
+    "en": "\"Market price\" seafood is priced by today's catch. Please ask staff.",
+    "ko": "'시가' 해산물은 당일 어획에 따라 가격이 달라집니다. 직원에게 문의해 주세요.",
+    "ja": "「時価」の海鮮はその日の水揚げで価格が変わります。スタッフにお尋ねください。"
+  },
+  "theme": {
+    "primary": "#a3221b",
+    "background": "#fbf6ee",
+    "text": "#2b1d16",
+    "accent": "#d99a2b",
+    "font": "serif",
+    "logo": "",
+    "cover": ""
+  },
+  "categories": [
+    {
+      "id": "signature",
+      "name": {
+        "zh": "招牌必點",
+        "en": "Signatures",
+        "ko": "시그니처",
+        "ja": "看板メニュー"
+      },
+      "items": [
+        {
+          "id": "lobster-noodles",
+          "glyph": "蝦",
+          "market": true,
+          "tags": [
+            "signature",
+            "share"
+          ],
+          "name": {
+            "zh": "龍蝦粉絲煲",
+            "en": "Lobster & Glass Noodle Pot",
+            "ko": "랍스터 당면 찜",
+            "ja": "ロブスターと春雨の土鍋煮"
+          },
+          "desc": {
+            "zh": "整隻龍蝦與吸飽湯汁的粉絲同煲",
+            "en": "Whole lobster slow-cooked with glass noodles that soak up the broth.",
+            "ko": "랍스터 한 마리를 육수를 머금은 당면과 함께 끓였습니다.",
+            "ja": "丸ごとのロブスターを、旨みたっぷりの春雨と一緒に煮込みました。"
+          }
+        },
+        {
+          "id": "grilled-squid",
+          "glyph": "烤",
+          "price": 380,
+          "tags": [
+            "signature"
+          ],
+          "name": {
+            "zh": "炭烤透抽",
+            "en": "Charcoal-Grilled Squid",
+            "ko": "숯불 오징어 구이",
+            "ja": "剣先イカの炭火焼き"
+          },
+          "desc": {
+            "zh": "只用炭火、不加調味，吃海鮮原味",
+            "en": "Grilled over charcoal with no seasoning. Pure fresh-squid flavor.",
+            "ko": "양념 없이 숯불로만 구워 신선한 오징어 본연의 맛.",
+            "ja": "味付けなしの炭火焼き。イカ本来の旨みを。"
+          }
+        },
+        {
+          "id": "steamed-crab",
+          "glyph": "蟹",
+          "market": true,
+          "tags": [
+            "signature",
+            "share"
+          ],
+          "name": {
+            "zh": "清蒸紅蟳",
+            "en": "Steamed Mud Crab",
+            "ko": "머드크랩 찜",
+            "ja": "ノコギリガザミの姿蒸し"
+          },
+          "desc": {
+            "zh": "當季紅蟳清蒸，蟹膏飽滿",
+            "en": "Seasonal mud crab, simply steamed, full of rich roe.",
+            "ko": "제철 머드크랩을 쪄서 알이 가득합니다.",
+            "ja": "旬のノコギリガザミを蒸しで。内子たっぷり。"
+          }
+        },
+        {
+          "id": "mullet-roe",
+          "glyph": "子",
+          "price": 480,
+          "tags": [
+            "signature"
+          ],
+          "name": {
+            "zh": "炙烤烏魚子",
+            "en": "Seared Mullet Roe (Karasumi)",
+            "ko": "숭어알 구이 (카라스미)",
+            "ja": "炙りカラスミ"
+          },
+          "desc": {
+            "zh": "高雄特產，配蒜苗與白蘿蔔",
+            "en": "A Kaohsiung specialty, served with green garlic and daikon.",
+            "ko": "가오슝 특산물, 풋마늘과 무를 곁들여 냅니다.",
+            "ja": "高雄名物。葉ニンニクと大根を添えて。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cold",
+      "name": {
+        "zh": "生魚片．冷盤",
+        "en": "Sashimi & Cold Dishes",
+        "ko": "회 · 냉채",
+        "ja": "刺身・前菜"
+      },
+      "items": [
+        {
+          "id": "sashimi",
+          "glyph": "鮮",
+          "sizes": {
+            "S": 480,
+            "L": 880
+          },
+          "tags": [
+            "share"
+          ],
+          "name": {
+            "zh": "綜合生魚片",
+            "en": "Assorted Sashimi",
+            "ko": "모둠회",
+            "ja": "刺身盛り合わせ"
+          },
+          "desc": {
+            "zh": "當日現流魚貨",
+            "en": "Today's fresh catch.",
+            "ko": "당일 들어온 신선한 생선.",
+            "ja": "その日に揚がった鮮魚。"
+          }
+        },
+        {
+          "id": "cucumber",
+          "glyph": "瓜",
+          "price": 120,
+          "tags": [
+            "spicy",
+            "veg"
+          ],
+          "name": {
+            "zh": "涼拌小黃瓜",
+            "en": "Smashed Cucumber Salad",
+            "ko": "오이무침",
+            "ja": "たたききゅうりの和え物"
+          },
+          "desc": {
+            "zh": "蒜香微辣",
+            "en": "Garlicky and lightly spicy.",
+            "ko": "마늘 향, 살짝 매콤.",
+            "ja": "にんにく風味、ほんのりピリ辛。"
+          }
+        },
+        {
+          "id": "drunken-chicken",
+          "glyph": "雞",
+          "price": 280,
+          "name": {
+            "zh": "紹興醉雞",
+            "en": "Drunken Chicken",
+            "ko": "소흥주 닭고기 냉채",
+            "ja": "酔鶏（紹興酒漬け鶏）"
+          },
+          "desc": {
+            "zh": "紹興酒浸漬，冰涼滑嫩",
+            "en": "Chilled chicken marinated in Shaoxing rice wine.",
+            "ko": "소흥주에 재운 차가운 닭고기.",
+            "ja": "紹興酒に漬けた冷製の鶏肉。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "wok",
+      "name": {
+        "zh": "海鮮熱炒",
+        "en": "Seafood Wok Dishes",
+        "ko": "해산물 볶음",
+        "ja": "海鮮炒め"
+      },
+      "items": [
+        {
+          "id": "pomfret",
+          "glyph": "魚",
+          "market": true,
+          "name": {
+            "zh": "乾煎白鯧",
+            "en": "Pan-Fried Silver Pomfret",
+            "ko": "병어 구이",
+            "ja": "マナガツオの焼き物"
+          },
+          "desc": {
+            "zh": "外酥內嫩，簡單鹽味",
+            "en": "Crispy skin, tender inside, lightly salted.",
+            "ko": "겉은 바삭, 속은 부드럽게, 소금으로만 간.",
+            "ja": "皮はパリッと身はふっくら、塩のみで。"
+          }
+        },
+        {
+          "id": "pineapple-shrimp",
+          "glyph": "蝦",
+          "price": 420,
+          "name": {
+            "zh": "鳳梨蝦球",
+            "en": "Pineapple Shrimp Balls",
+            "ko": "파인애플 새우볼",
+            "ja": "パイナップル海老マヨ"
+          },
+          "desc": {
+            "zh": "酥炸蝦仁拌美乃滋與鳳梨",
+            "en": "Crispy shrimp tossed with mayo and pineapple.",
+            "ko": "바삭한 새우에 마요네즈와 파인애플.",
+            "ja": "サクサク海老にマヨネーズとパイナップル。"
+          }
+        },
+        {
+          "id": "three-cup-squid",
+          "glyph": "杯",
+          "price": 380,
+          "name": {
+            "zh": "三杯中卷",
+            "en": "Three-Cup Squid",
+            "ko": "삼배 오징어 볶음",
+            "ja": "ヤリイカの三杯炒め"
+          },
+          "desc": {
+            "zh": "麻油、醬油、米酒與九層塔",
+            "en": "Sesame oil, soy sauce, rice wine and Thai basil.",
+            "ko": "참기름, 간장, 미주와 바질로 볶았습니다.",
+            "ja": "ごま油・醤油・米酒とバジルで炒めて。"
+          }
+        },
+        {
+          "id": "fried-oysters",
+          "glyph": "蚵",
+          "price": 320,
+          "name": {
+            "zh": "椒鹽蚵仔酥",
+            "en": "Crispy Fried Oysters",
+            "ko": "굴튀김",
+            "ja": "カキの唐揚げ"
+          },
+          "desc": {
+            "zh": "椒鹽酥炸，配炸九層塔",
+            "en": "Salt-and-pepper fried, with crispy basil.",
+            "ko": "소금후추 튀김, 바삭한 바질과 함께.",
+            "ja": "椒塩揚げ、揚げバジル添え。"
+          }
+        },
+        {
+          "id": "garlic-shrimp",
+          "glyph": "蒜",
+          "price": 450,
+          "name": {
+            "zh": "蒜蓉蒸蝦",
+            "en": "Garlic Steamed Shrimp",
+            "ko": "마늘 새우찜",
+            "ja": "海老のにんにく蒸し"
+          },
+          "desc": {
+            "zh": "大量蒜蓉鋪在冬粉上清蒸",
+            "en": "Steamed with lots of garlic over glass noodles.",
+            "ko": "다진 마늘을 듬뿍 올려 당면 위에 쪘습니다.",
+            "ja": "たっぷりのにんにくと春雨で蒸し上げ。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "veg",
+      "name": {
+        "zh": "時蔬",
+        "en": "Vegetables",
+        "ko": "채소",
+        "ja": "野菜"
+      },
+      "items": [
+        {
+          "id": "sweet-potato-leaves",
+          "glyph": "菜",
+          "price": 150,
+          "tags": [
+            "veg"
+          ],
+          "name": {
+            "zh": "炒地瓜葉",
+            "en": "Stir-Fried Sweet Potato Leaves",
+            "ko": "고구마잎 볶음",
+            "ja": "さつまいも葉の炒め"
+          },
+          "desc": {
+            "zh": "蒜炒，台灣家常味",
+            "en": "Wok-fried with garlic. A Taiwanese home classic.",
+            "ko": "마늘과 볶은 대만 가정식.",
+            "ja": "にんにく炒め。台湾の家庭の味。"
+          }
+        },
+        {
+          "id": "cabbage",
+          "glyph": "菜",
+          "price": 150,
+          "tags": [
+            "veg"
+          ],
+          "name": {
+            "zh": "清炒高麗菜",
+            "en": "Stir-Fried Cabbage",
+            "ko": "양배추 볶음",
+            "ja": "キャベツ炒め"
+          },
+          "desc": {
+            "zh": "清甜爽脆",
+            "en": "Sweet and crunchy.",
+            "ko": "달고 아삭합니다.",
+            "ja": "甘くてシャキシャキ。"
+          }
+        },
+        {
+          "id": "basil-eggplant",
+          "glyph": "茄",
+          "price": 200,
+          "tags": [
+            "veg",
+            "spicy"
+          ],
+          "name": {
+            "zh": "塔香茄子",
+            "en": "Basil Eggplant",
+            "ko": "바질 가지볶음",
+            "ja": "ナスのバジル炒め"
+          },
+          "desc": {
+            "zh": "九層塔爆香，微辣",
+            "en": "Fried with Thai basil, mildly spicy.",
+            "ko": "바질 향, 살짝 매콤.",
+            "ja": "バジルの香り、ほんのりピリ辛。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "soup-rice",
+      "name": {
+        "zh": "湯．飯麵",
+        "en": "Soup, Rice & Noodles",
+        "ko": "탕 · 밥 · 면",
+        "ja": "スープ・ご飯・麺"
+      },
+      "items": [
+        {
+          "id": "fish-soup",
+          "glyph": "湯",
+          "price": 320,
+          "tags": [
+            "share"
+          ],
+          "name": {
+            "zh": "薑絲鮮魚湯",
+            "en": "Fresh Fish & Ginger Soup",
+            "ko": "생강 생선탕",
+            "ja": "鮮魚の生姜スープ"
+          },
+          "desc": {
+            "zh": "薑絲清湯，當日鮮魚",
+            "en": "Clear ginger broth with today's fish.",
+            "ko": "생강을 넣은 맑은 국물에 당일 생선.",
+            "ja": "生姜の効いた澄んだスープに、その日の鮮魚。"
+          }
+        },
+        {
+          "id": "mullet-vermicelli",
+          "glyph": "粉",
+          "price": 180,
+          "name": {
+            "zh": "烏魚米粉湯",
+            "en": "Mullet Rice Noodle Soup",
+            "ko": "숭어 쌀국수탕",
+            "ja": "ボラのビーフンスープ"
+          },
+          "desc": {
+            "zh": "古早味，烏魚乾熬湯",
+            "en": "Old-style soup simmered with dried mullet.",
+            "ko": "말린 숭어로 우린 옛날 맛.",
+            "ja": "干しボラで煮出した昔ながらの味。"
+          }
+        },
+        {
+          "id": "fried-rice",
+          "glyph": "飯",
+          "sizes": {
+            "S": 220,
+            "L": 380
+          },
+          "name": {
+            "zh": "海鮮炒飯",
+            "en": "Seafood Fried Rice",
+            "ko": "해산물 볶음밥",
+            "ja": "海鮮チャーハン"
+          },
+          "desc": {
+            "zh": "蝦仁、花枝、蛋",
+            "en": "Shrimp, cuttlefish and egg.",
+            "ko": "새우, 갑오징어, 달걀.",
+            "ja": "海老・コウイカ・卵入り。"
+          }
+        },
+        {
+          "id": "rice",
+          "glyph": "飯",
+          "price": 20,
+          "tags": [
+            "veg"
+          ],
+          "name": {
+            "zh": "白飯",
+            "en": "Steamed Rice",
+            "ko": "공깃밥",
+            "ja": "ライス"
+          }
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "zh": "飲料",
+        "en": "Drinks",
+        "ko": "음료",
+        "ja": "ドリンク"
+      },
+      "items": [
+        {
+          "id": "taiwan-beer",
+          "glyph": "酒",
+          "price": 100,
+          "name": {
+            "zh": "台灣啤酒",
+            "en": "Taiwan Beer",
+            "ko": "대만 맥주",
+            "ja": "台湾ビール"
+          },
+          "desc": {
+            "zh": "冰涼瓶裝",
+            "en": "Ice-cold bottle.",
+            "ko": "시원한 병맥주.",
+            "ja": "キンキンに冷えた瓶ビール。"
+          }
+        },
+        {
+          "id": "winter-melon-tea",
+          "glyph": "茶",
+          "price": 50,
+          "tags": [
+            "veg"
+          ],
+          "name": {
+            "zh": "冬瓜茶",
+            "en": "Winter Melon Tea",
+            "ko": "동과차",
+            "ja": "冬瓜茶"
+          },
+          "desc": {
+            "zh": "古早味甜茶",
+            "en": "Traditional sweet Taiwanese tea.",
+            "ko": "대만 전통의 달콤한 차.",
+            "ja": "台湾の昔ながらの甘いお茶。"
+          }
+        },
+        {
+          "id": "sour-plum",
+          "glyph": "梅",
+          "price": 60,
+          "tags": [
+            "veg"
+          ],
+          "name": {
+            "zh": "酸梅湯",
+            "en": "Sour Plum Drink",
+            "ko": "매실 음료 (산메이탕)",
+            "ja": "酸梅湯（梅ドリンク）"
+          },
+          "desc": {
+            "zh": "酸甜解膩",
+            "en": "Sweet and sour smoked-plum drink.",
+            "ko": "새콤달콤한 훈제 매실 음료.",
+            "ja": "甘酸っぱい燻製梅のドリンク。"
+          }
+        }
+      ]
+    }
+  ]
+}
